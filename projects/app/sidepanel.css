@@ -32,6 +32,10 @@
   --issue-key-color: #0052cc;
 }
 
+html {
+  scrollbar-gutter: stable;
+}
+
 body {
   font-family:
     Roboto,
