@@ -22,6 +22,7 @@ ALLOWED_FILES = {
 # List of allowed directories in the root directory.
 ALLOWED_DIRS = {
     "docs",
+    "store-listing",
     "projects",
     "scripts",
     ".github",
