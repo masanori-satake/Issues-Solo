@@ -1,6 +1,6 @@
 # Issues-Solo - Jira Issues Side Panel Viewer
 
-[![version](https://img.shields.io/badge/version-1.3.9-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.3.10-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/cehkajdhieihmoghbneckifpkoafmbco?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/cehkajdhieihmoghbneckifpkoafmbco)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](#-privacy--security)
@@ -85,3 +85,5 @@ ______________________________________________________________________
 ## 📄 Disclaimer
 
 This software is a personal open-source project and is provided "AS IS" without warranty of any kind. Use at your own risk, as per the MIT License.
+
+ストア掲載文の正本: [store-listing/](store-listing/)
