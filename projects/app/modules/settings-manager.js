@@ -630,6 +630,9 @@ export class SettingsManager {
 
     const okBtn = document.getElementById("confirm-ok");
     const cancelBtn = document.getElementById("confirm-cancel");
+    // メッセージ表示（showMessage）で隠したキャンセルと色を戻す
+    cancelBtn.classList.remove("hidden");
+    okBtn.classList.add("danger");
 
     const cleanup = () => {
       dialog.classList.add("hidden");
@@ -649,6 +652,29 @@ export class SettingsManager {
 
     okBtn.addEventListener("click", handleOk);
     cancelBtn.addEventListener("click", handleCancel);
+  }
+
+  /**
+   * ブラウザ標準の警告ダイアログの代わりに、確認ダイアログを
+   * OKボタンのみで表示します。
+   * @param {string} message 表示するメッセージ
+   */
+  showMessage(message) {
+    const dialog = this.elements.confirmDialog;
+    document.getElementById("confirm-title").textContent =
+      chrome.i18n.getMessage("notice");
+    document.getElementById("confirm-message").textContent = message;
+    const okBtn = document.getElementById("confirm-ok");
+    const cancelBtn = document.getElementById("confirm-cancel");
+    cancelBtn.classList.add("hidden");
+    okBtn.classList.remove("danger");
+    dialog.classList.remove("hidden");
+    const handleOk = () => {
+      dialog.classList.add("hidden");
+      okBtn.removeEventListener("click", handleOk);
+    };
+    okBtn.addEventListener("click", handleOk);
+    okBtn.focus();
   }
 
   /**
@@ -702,7 +728,7 @@ export class SettingsManager {
     try {
       normalized = normalizeHostInput(rawUrl);
     } catch (e) {
-      alert(chrome.i18n.getMessage("invalidHost"));
+      this.showMessage(chrome.i18n.getMessage("invalidHost"));
       return;
     }
 
@@ -714,7 +740,7 @@ export class SettingsManager {
         });
       } catch (e) {}
       if (!granted) {
-        alert(chrome.i18n.getMessage("permissionDenied"));
+        this.showMessage(chrome.i18n.getMessage("permissionDenied"));
         return;
       }
     }
@@ -748,7 +774,7 @@ export class SettingsManager {
     try {
       normalized = normalizeHostInput(rawUrl);
     } catch (e) {
-      alert(chrome.i18n.getMessage("invalidHost"));
+      this.showMessage(chrome.i18n.getMessage("invalidHost"));
       return;
     }
 
@@ -785,7 +811,7 @@ export class SettingsManager {
           granted = await chrome.permissions.request({ origins: [newOrigin] });
         } catch (e) {}
         if (!granted) {
-          alert(chrome.i18n.getMessage("permissionDenied"));
+          this.showMessage(chrome.i18n.getMessage("permissionDenied"));
           return;
         }
       }
@@ -992,7 +1018,7 @@ export class SettingsManager {
       await this.renderProjectSettings();
       this.updateMaxHistoryUI(await this.db.getMaxHistoryCount());
 
-      alert(chrome.i18n.getMessage("settingsImportSuccess"));
+      this.showMessage(chrome.i18n.getMessage("settingsImportSuccess"));
     } catch (e) {
       console.error("Settings import failed", e);
       throw e;

@@ -94,7 +94,12 @@ describe("SettingsManager.handleSettingsImport", () => {
       origins: ["https://new-jira.com/*"],
     });
     expect(chrome.storage.local.set).toHaveBeenCalled();
-    expect(global.alert).toHaveBeenCalledWith("settingsImportSuccess");
+    expect(document.getElementById("confirm-message").textContent).toBe(
+      "settingsImportSuccess",
+    );
+    expect(
+      document.getElementById("confirm-dialog").classList.contains("hidden"),
+    ).toBe(false);
   });
 
   test("should exclude host if permission is denied", async () => {

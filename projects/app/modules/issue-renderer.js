@@ -17,12 +17,20 @@ export class IssueRenderer {
    * @param {Object} db IssuesDB インスタンス
    * @param {Function} onIssueClick 課題クリック時のコールバック
    * @param {Set<string>} loadingUrls 読み込み中の課題URLのセット
+   * @param {Function} onOpenSettings 設定パネルを開くコールバック（初回設定導線用）
    */
-  constructor(listElement, db, onIssueClick, loadingUrls = new Set()) {
+  constructor(
+    listElement,
+    db,
+    onIssueClick,
+    loadingUrls = new Set(),
+    onOpenSettings = null,
+  ) {
     this.listElement = listElement;
     this.db = db;
     this.onIssueClick = onIssueClick;
     this.loadingUrls = loadingUrls;
+    this.onOpenSettings = onOpenSettings;
   }
 
   /**
@@ -62,7 +70,25 @@ export class IssueRenderer {
       this.listElement.textContent = "";
       const noHistory = document.createElement("div");
       noHistory.className = "no-history";
-      noHistory.textContent = chrome.i18n.getMessage("noHistory");
+      if (settings.length === 0) {
+        // Jiraホスト未設定の初回利用時は、設定パネルへの導線を出す
+        const title = document.createElement("p");
+        title.className = "setup-guide-title";
+        title.textContent = chrome.i18n.getMessage("setupJiraTitle");
+        const description = document.createElement("p");
+        description.textContent = chrome.i18n.getMessage(
+          "setupJiraDescription",
+        );
+        const button = document.createElement("button");
+        button.className = "text-btn setup-guide-btn";
+        button.textContent = chrome.i18n.getMessage("openSettings");
+        button.addEventListener("click", () => {
+          if (this.onOpenSettings) this.onOpenSettings();
+        });
+        noHistory.append(title, description, button);
+      } else {
+        noHistory.textContent = chrome.i18n.getMessage("noHistory");
+      }
       this.listElement.appendChild(noHistory);
       return;
     }

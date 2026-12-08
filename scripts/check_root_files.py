@@ -11,6 +11,7 @@ ALLOWED_FILES = {
     ".gitignore",
     ".python-version",
     "README.md",
+    "CHANGELOG.md",
     "SECURITY.md",
     "jest.config.js",
     "jest.setup.js",

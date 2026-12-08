@@ -164,6 +164,18 @@
   "noHistory": {
     "message": "履歴が見つかりません。"
   },
+  "notice": {
+    "message": "お知らせ"
+  },
+  "setupJiraTitle": {
+    "message": "まずはJiraサイトを設定してください"
+  },
+  "setupJiraDescription": {
+    "message": "設定で利用中のJiraサイトを登録すると、開いた課題がここに集まります。"
+  },
+  "openSettings": {
+    "message": "設定を開く"
+  },
   "tabOpened": {
     "message": "タブが開いています"
   },
