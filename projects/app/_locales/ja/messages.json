@@ -6,7 +6,7 @@
     "message": "Issues-Solo"
   },
   "extDescription": {
-    "message": "開いたJira Issueを閲覧履歴として自動で保存。サイドパネルからすぐに開き直せます。プロジェクト別に整理でき、データは完全ローカル保存です。"
+    "message": "開いたJira Issueを閲覧履歴として自動で保存。サイドパネルからすぐに開き直せます。プロジェクト別に整理でき、データは完全ローカルです。"
   },
   "actionTitle": {
     "message": "Issues-Soloを開く"
