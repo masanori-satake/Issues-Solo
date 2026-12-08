@@ -14,8 +14,9 @@ playwright/.cache/
 # Production
 releases/
 *.zip
-# 生成される PNG アイコンは共通 generate-icons action で projects/app/icons へ出力する（git管理外）
-projects/app/icons/
+# PNG アイコン (projects/app/icons/) は未パッケージ読み込みでも manifest の参照が
+# 解決できるよう git 管理する。リリース時は共通 generate-icons action が
+# projects/app/assets/icon.svg から再生成するため、SVG を変えたら PNG も再生成してコミットすること
 
 # Misc
 .DS_Store
