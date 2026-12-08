@@ -1,6 +1,9 @@
 # Issues-Solo ストア掲載文正本（Microsoft Edge Add-ons）
 
-> READMEと `_locales` から起こしたもので、ストア側の現行文と未照合です。照合は提出時に行います。
+> READMEと `_locales` から起こしたもので、2026-12-09 にストア側の現行文と照合済みです。
+> 短い説明の差異は意図したシリーズ標準化によるもので、この正本が正です。
+> 詳細説明は README からの転記で、ストア現行文にある誤解防止文が正本には無いなど、ストア現行文とは異なります。詳細説明はそのまま提出できる文ではないため、提出時はストア現行文を基に差分を確認してから反映してください。
+> Edge 版では、README 転記に残っていた Chrome 向けのインストール案内を Edge 向けに修正済みです。
 
 ## 基本情報
 
@@ -31,18 +34,18 @@ Recently viewed Jira issues, auto-saved in the side panel. Reopen in one click, 
 # Issues-Solo - Jira Issues Side Panel Viewer
 
 
-> **View and manage assigned Jira Issues instantly in Chrome Side Panel with zero context switching for maximum developer velocity.**
+> **View and manage assigned Jira Issues instantly in the Microsoft Edge side panel with zero context switching for maximum developer velocity.**
 
 ## 💡 Overview & Problem Solved
 
 Managing multiple Jira tabs during software development often leads to tab overload, lost context, and wasted time searching for recently viewed issues.
 
-**Issues-Solo** is a privacy-first `chrome-extension` designed for developers. Operating directly within the Chrome `side-panel`, it automatically captures your browsing history for Jira tickets, allowing you to instantly reopen, filter, and organize your `jira-issues` without interrupting your workflow.
+**Issues-Solo** is a privacy-first browser extension designed for developers. Operating directly within the Microsoft Edge `side-panel`, it automatically captures your browsing history for Jira tickets, allowing you to instantly reopen, filter, and organize your `jira-issues` without interrupting your workflow.
 
 ## ✨ Key Features
 
 - **Automatic Jira History Tracking**: Effortlessly records viewed Jira issue keys and titles from registered Cloud and self-hosted Jira instances.
-- **Side Panel Integration**: Access your active tasks and recently opened `jira-issues` at any time directly from the Chrome `side-panel`.
+- **Side Panel Integration**: Access your active tasks and recently opened `jira-issues` at any time directly from the Microsoft Edge `side-panel`.
 - **Flexible Sorting & Organization**: Group and sort issues by last accessed time, issue key, priority, or status.
 - **Multi-Host & Custom Project Support**: Track issues across multiple Jira hosts and customize project color tags.
 - **Import & Export**: Backup and transfer history and settings data via clean NDJSON/JSON format.
@@ -58,10 +61,10 @@ Managing multiple Jira tabs during software development often leads to tab overl
 ### 🛠️ Developer Mode Setup
 
 1. Download or clone this repository.
-1. Open Chrome and navigate to `chrome://extensions`.
+1. Open Microsoft Edge and navigate to `edge://extensions`.
 1. Enable **Developer mode** in the top-right corner.
 1. Click **Load unpacked** and select the `projects/app` directory.
-1. Open the Chrome Side Panel, select **Issues-Solo**, and pin it to your toolbar for quick access.
+1. Open the Microsoft Edge side panel, select **Issues-Solo**, and pin it to your toolbar for quick access.
 
 ______________________________________________________________________
 
@@ -69,7 +72,7 @@ ______________________________________________________________________
 
 ### Issues-Solo - Jira Issueをサイドパネルで一括管理
 
-JiraのIssueや閲覧履歴をタブを切り替えずにChromeサイドパネルで素早く確認・管理。開発作業の手を止めずに、アサインされた課題や進捗を一目で把握できます。
+JiraのIssueや閲覧履歴をタブを切り替えずにMicrosoft Edge のサイドパネルで素早く確認・管理。開発作業の手を止めずに、アサインされた課題や進捗を一目で把握できます。
 
 ### 💡 課題と解決策
 
@@ -85,7 +88,7 @@ JiraのIssueや閲覧履歴をタブを切り替えずにChromeサイドパネ�
 ### 🛠️ インストール方法 (開発版Zip)
 
 1. このリポジトリからソースコードをダウンロードまたはクローンします。
-1. ブラウザで拡張機能管理ページを開きます（Chrome: `chrome://extensions`）。
+1. ブラウザで拡張機能管理ページを開きます（Microsoft Edge: `edge://extensions`）。
 1. 「デベロッパー モード」をオンにします。
 1. 「パッケージ化されていない拡張機能を読み込む」ボタンをクリックし、`projects/app` ディレクトリを選択します。
 1. ツールバーの拡張機能アイコンをクリックし、Issues-Solo をピン留めして使用します。
@@ -121,6 +124,6 @@ This software is a personal open-source project and is provided "AS IS" without 
 
 ## 提出時チェック
 
-- ストア側現行文との照合
+- ストア側現行文との照合（2026-12-09 照合済み。提出時は詳細説明の差分を再確認）
 - 短い説明と `_locales` の一致
 - 申告内容と manifest 権限の一致
