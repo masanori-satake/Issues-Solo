@@ -16,6 +16,7 @@ class SidePanel {
       this.db,
       this.handleIssueClick.bind(this),
       this.loadingUrls,
+      () => this.settings.open(),
     );
     this.settings = new SettingsManager(this.db, this.renderer);
 
@@ -184,7 +185,9 @@ class SidePanel {
         const ndjson = issues.map((i) => JSON.stringify(i)).join("\n");
         try {
           await navigator.clipboard.writeText(ndjson);
-          alert(chrome.i18n.getMessage("historyExportSuccess"));
+          this.settings.showMessage(
+            chrome.i18n.getMessage("historyExportSuccess"),
+          );
         } catch (err) {
           console.error(err);
         }
@@ -199,7 +202,9 @@ class SidePanel {
           ).value;
           await this.db.importIssues(text, mode);
           await this.renderer.render();
-          alert(chrome.i18n.getMessage("historyImportSuccess"));
+          this.settings.showMessage(
+            chrome.i18n.getMessage("historyImportSuccess"),
+          );
         });
       });
 
@@ -222,7 +227,9 @@ class SidePanel {
         };
         try {
           await navigator.clipboard.writeText(JSON.stringify(data, null, 2));
-          alert(chrome.i18n.getMessage("settingsExportSuccess"));
+          this.settings.showMessage(
+            chrome.i18n.getMessage("settingsExportSuccess"),
+          );
         } catch (err) {
           console.error(err);
         }

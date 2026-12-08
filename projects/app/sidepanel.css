@@ -1060,6 +1060,11 @@ section:last-child {
   color: var(--secondary-text);
 }
 
+.setup-guide-title {
+  font-weight: bold;
+  color: var(--text-color);
+}
+
 /* Hover, Active, Focus States */
 @media (hover: hover) {
   .sort-btn:hover {

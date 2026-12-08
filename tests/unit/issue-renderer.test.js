@@ -41,6 +41,22 @@ describe("IssueRenderer", () => {
     expect(listElement.querySelector(".no-history")).toBeTruthy();
   });
 
+  test("should guide to settings when no Jira host is configured", async () => {
+    const onOpenSettings = jest.fn();
+    const guideRenderer = new IssueRenderer(
+      listElement,
+      db,
+      onIssueClick,
+      new Set(),
+      onOpenSettings,
+    );
+    await guideRenderer.render();
+    const button = listElement.querySelector(".setup-guide-btn");
+    expect(button).toBeTruthy();
+    button.click();
+    expect(onOpenSettings).toHaveBeenCalled();
+  });
+
   test("should render issue items", async () => {
     const issues = [
       {

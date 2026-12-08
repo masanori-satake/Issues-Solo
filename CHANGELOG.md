@@ -1,0 +1,13 @@
+# Changelog
+
+## [1.3.9] - 2026-12-08
+
+### English
+
+- Replaced the browser's built-in alert dialogs with the extension's own dialog (the existing confirmation dialog shown with an OK button only).
+- When no Jira site is registered yet, the empty side panel now explains the first step and offers a button that opens Settings.
+
+### 日本語
+
+- ブラウザ標準の警告ダイアログを、既存の確認ダイアログをOKボタンのみで表示する自前ダイアログに置き換えました。
+- Jiraサイトが未登録のとき、空のサイドパネルに初回設定の案内と、設定を開くボタンを表示するようにしました。

@@ -164,6 +164,18 @@
   "noHistory": {
     "message": "No history found."
   },
+  "notice": {
+    "message": "Notice"
+  },
+  "setupJiraTitle": {
+    "message": "Set up your Jira site first"
+  },
+  "setupJiraDescription": {
+    "message": "Register the Jira site you use in Settings, and issues you open will be collected here."
+  },
+  "openSettings": {
+    "message": "Open Settings"
+  },
   "tabOpened": {
     "message": "Tab is open"
   },
