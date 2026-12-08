@@ -6,7 +6,7 @@
     "message": "Issues-Solo"
   },
   "extDescription": {
-    "message": "Recently viewed Jira issues, auto-saved in the side panel. Reopen in one click, organized by project/host - stored 100% locally."
+    "message": "Recently viewed Jira issues, auto-saved in the side panel. Reopen in one click, organized by project/host. Fully local."
   },
   "actionTitle": {
     "message": "Open Issues-Solo"

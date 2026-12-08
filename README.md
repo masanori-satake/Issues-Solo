@@ -1,13 +1,9 @@
 # Issues-Solo - Jira Issues Side Panel Viewer
 
+[![version](https://img.shields.io/badge/version-1.3.7-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/cehkajdhieihmoghbneckifpkoafmbco?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/cehkajdhieihmoghbneckifpkoafmbco)
-[![version](https://img.shields.io/badge/version-1.3.6-blue)](projects/app/manifest.json)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](#-privacy--security)
-[![Manifest V3](https://img.shields.io/badge/Manifest-V3-orange)](projects/app/manifest.json)
-[![Tests](https://img.shields.io/github/actions/workflow/status/masanori-satake/Issues-Solo/code-quality.yml?branch=main&label=Tests)](https://github.com/masanori-satake/Issues-Solo/actions/workflows/code-quality.yml)
-[![Coverage](https://img.shields.io/github/actions/workflow/status/masanori-satake/Issues-Solo/coverage.yml?branch=main&label=Coverage)](https://github.com/masanori-satake/Issues-Solo/actions/workflows/coverage.yml)
-[![Pure Vanilla JS](https://img.shields.io/badge/Pure%20Vanilla%20JS-Zero%20Dependencies-informational?logo=javascript&logoColor=white)](#-privacy--security)
 
 > **View and manage assigned Jira Issues instantly in Chrome Side Panel with zero context switching for maximum developer velocity.**
 
