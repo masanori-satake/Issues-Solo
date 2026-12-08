@@ -1,9 +1,20 @@
 # Issues-Solo - Jira Issues Side Panel Viewer
 
-[![version](https://img.shields.io/badge/version-1.3.10-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-1.3.11-blue)](projects/app/manifest.json)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/cehkajdhieihmoghbneckifpkoafmbco?logo=google-chrome&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/cehkajdhieihmoghbneckifpkoafmbco)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](#-privacy--security)
+
+
+<p align="center">
+  <strong>Language / 言語:</strong> <a href="#english">English</a> | <a href="#japanese">日本語</a>
+</p>
+
+---
+
+<a id="english"></a>
+
+## English
 
 > **View and manage assigned Jira Issues instantly in Chrome Side Panel with zero context switching for maximum developer velocity.**
 
@@ -37,9 +48,19 @@ Managing multiple Jira tabs during software development often leads to tab overl
 1. Click **Load unpacked** and select the `projects/app` directory.
 1. Open the Chrome Side Panel, select **Issues-Solo**, and pin it to your toolbar for quick access.
 
-______________________________________________________________________
+## 📄 Disclaimer
 
-## 🇯🇵 日本語
+This software is a personal open-source project and is provided "AS IS" without warranty of any kind. The developer assumes no responsibility for any damage arising from its use. Use at your own risk.
+
+## License
+
+[MIT License](LICENSE)
+
+---
+
+<a id="japanese"></a>
+
+## 日本語
 
 ### Issues-Solo - Jira Issueをサイドパネルで一括管理
 
@@ -54,7 +75,8 @@ JiraのIssueや閲覧履歴をタブを切り替えずにChromeサイドパネ�
 - **Jira閲覧履歴の自動追跡**: クラウド・オンプレミスのJira課題ページを閲覧するだけでキーとタイトルを自動保存。
 - **サイドパネル常駐**: 作業の邪魔にならないサイドパネル上で、いつでも課題を確認可能。
 - **ソート＆グループ化**: 最終アクセス日時・課題ID・優先度・ステータス別に並び替え可能。
-- **完全ローカル保存**: IndexedDBにデータを保存し、外部サーバーへのデータ送信は一切行いません。
+- **複数ホストとプロジェクト色分け**: 複数のJiraホストをまたいで課題を追跡でき、プロジェクトごとに色タグを付けられます。
+- **インポートとエクスポート**: 履歴と設定を NDJSON/JSON 形式でバックアップしたり、移したりできます。
 
 ### 🛠️ インストール方法 (開発版Zip)
 
@@ -72,7 +94,7 @@ JiraのIssueや閲覧履歴をタブを切り替えずにChromeサイドパネ�
 
 ### 🔒 プライバシーとセキュリティ
 
-- **100% Local**: 収集したIssue情報と閲覧履歴はIndexedDBに保存し、外部サーバーへ送信しません。
+- **完全ローカル実行**: 収集したIssue情報と閲覧履歴はブラウザのIndexedDBに保存し、外部サーバーへ送信しません。
 - **トラッキングなし**: アクセス解析や広告、外部サービスへのデータ送信は一切行いません。
 - **透明性**: Vanilla JS で記述されており、依存関係によるブラックボックスがありません。
 
@@ -80,10 +102,8 @@ JiraのIssueや閲覧履歴をタブを切り替えずにChromeサイドパネ�
 
 本ソフトウェアは個人開発によるオープンソースプロジェクトであり、無保証です。利用により生じたいかなる損害についても、開発者は一切の責任を負いません。自己責任でご利用ください。
 
-______________________________________________________________________
+### ライセンス
 
-## 📄 Disclaimer
-
-This software is a personal open-source project and is provided "AS IS" without warranty of any kind. Use at your own risk, as per the MIT License.
+[MIT License](LICENSE)
 
 ストア掲載文の正本: [store-listing/](store-listing/)
