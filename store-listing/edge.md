@@ -31,8 +31,8 @@ Recently viewed Jira issues, auto-saved in the side panel. Reopen in one click, 
 
 ## 詳細説明（READMEから起こしたもの）
 
+<!-- markdownlint-disable-next-line MD025 -->
 # Issues-Solo - Jira Issues Side Panel Viewer
-
 
 > **View and manage assigned Jira Issues instantly in the Microsoft Edge side panel with zero context switching for maximum developer velocity.**
 
